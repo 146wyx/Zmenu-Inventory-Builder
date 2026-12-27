@@ -44332,7 +44332,7 @@ ${s.comment}`:s.comment
   mT=()=>({
     id:"local",
     name:"&8zMenu 菜单",
-    size:54,
+    size:36,
     file_name:"menu",
     updateInterval:0,
     clearInventory:!1,
@@ -61870,7 +61870,7 @@ Valid keys: `+JSON.stringify(Object.keys(X),
                     {
                       id:"top-inventory-size",
                       name:"size",
-                      value:(p==null?void 0:p.size)??54,
+                      value:(p==null?void 0:p.size)??36,
                       onChange:_,
                       title:"菜单大小",
                       "aria-label":"菜单大小",
